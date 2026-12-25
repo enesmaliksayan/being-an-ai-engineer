@@ -1,0 +1,20 @@
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Maskelenmemiş veri
+ham-veri/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Yerel ayarlar
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
